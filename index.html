@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Code Pilot</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1>Code Pilot</h1>
+
+    <div class="header-buttons">
+
+      <button id="themeBtn">
+      🌙
+      </button>
+
+      <button id="downloadBtn">
+        Download
+      </button>
+
+    </div>
+
+  </header>
+
+  <!-- MAIN -->
+
+  <div class="container">
+
+    <!-- EDITOR -->
+
+    <div class="editor-section">
+
+      <!-- TABS -->
+
+      <div class="tabs">
+
+        <button
+        class="tab active"
+        data-tab="html">
+
+          HTML
+
+        </button>
+
+        <button
+        class="tab"
+        data-tab="css">
+
+          CSS
+
+        </button>
+
+        <button
+        class="tab"
+        data-tab="js">
+
+          JS
+
+        </button>
+
+      </div>
+
+      <!-- HTML -->
+
+      <div
+      class="editor-box"
+      id="htmlBox">
+
+        <div class="editor-title">
+          HTML
+        </div>
+
+        <textarea
+        id="htmlCode"></textarea>
+
+      </div>
+
+      <!-- CSS -->
+
+      <div
+      class="editor-box"
+      id="cssBox"
+      style="display:none;">
+
+        <div class="editor-title">
+          CSS
+        </div>
+
+        <textarea
+        id="cssCode"></textarea>
+
+      </div>
+
+      <!-- JS -->
+
+      <div
+      class="editor-box"
+      id="jsBox"
+      style="display:none;">
+
+        <div class="editor-title">
+          JavaScript
+        </div>
+
+        <textarea
+        id="jsCode"></textarea>
+
+      </div>
+
+    </div>
+
+    <!-- DIVIDER -->
+
+    <div class="divider"></div>
+
+    <!-- OUTPUT -->
+
+    <div class="output-section">
+
+      <iframe id="output"></iframe>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
